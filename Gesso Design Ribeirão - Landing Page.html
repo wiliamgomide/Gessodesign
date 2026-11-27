@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gesso Design Ribeirão | Gesso, Drywall, Sancas e Iluminação em Ribeirão Preto</title>
+  <meta name="description" content="Especialistas em forros de gesso, drywall, sancas e iluminação embutida em Ribeirão Preto e região. Nota 4.5 no Google. Peça seu orçamento pelo WhatsApp!" />
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            graphite: {
+              900: '#18181B',
+              800: '#27272A',
+              700: '#3F3F46',
+            },
+            plaster: {
+              50: '#FAFAFA',
+              100: '#F4F4F5',
+              200: '#E4E4E7',
+            },
+            amberGlow: {
+              500: '#F59E0B',
+              600: '#D97706',
+              700: '#B45309',
+            },
+            whatsapp: {
+              500: '#22C55E',
+              600: '#16A34A',
+              700: '#15803D',
+            }
+          },
+          boxShadow: {
+            'led': '0 10px 40px -10px rgba(217, 119, 6, 0.25)',
+            'card': '0 4px 24px -4px rgba(24, 24, 27, 0.06)',
+            'card-hover': '0 20px 35px -10px rgba(24, 24, 27, 0.12)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Efeitos visuais personalizados mantendo estética arquitetônica */
+    .led-glow-line {
+      background: linear-gradient(90deg, rgba(217, 119, 6, 0) 0%, rgba(217, 119, 6, 0.85) 50%, rgba(217, 119, 6, 0) 100%);
+    }
+    .hero-ambient-glow {
+      background: radial-gradient(circle at 75% 30%, rgba(217, 119, 6, 0.16) 0%, rgba(24, 24, 27, 0) 60%);
+    }
+    @keyframes pulse-whatsapp {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.55);
+      }
+      50% {
+        box-shadow: 0 0 0 14px rgba(22, 163, 74, 0);
+      }
+    }
+    .whatsapp-pulse {
+      animation: pulse-whatsapp 2.5s infinite;
+    }
+  </style>
+</head>
+<body class="bg-plaster-50 text-graphite-900 font-sans antialiased selection:bg-amberGlow-600 selection:text-white overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- 1. HEADER (CABEÇALHO FIXO) -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-graphite-900/95 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo Tipográfica com Ícone Minimalista de Perfil Arquitetônico / LED -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none">
+          <div class="relative w-10 h-10 rounded-xl bg-graphite-800 border border-white/15 flex items-center justify-center overflow-hidden shadow-inner group-hover:border-amberGlow-600/60 transition-colors">
+            <!-- Ícone SVG representando perfil de sanca e faixa de luz indireta -->
+            <svg class="w-6 h-6" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 7H24V13H11V21H4V7Z" stroke="#FAFAFA" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M12 16.5H24" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M15 20.5H24" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.6"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-white font-bold text-lg sm:text-xl tracking-tight leading-none">
+              Gesso Design <span class="text-amberGlow-500 font-extrabold">Ribeirão</span>
+            </span>
+            <span class="text-[11px] uppercase tracking-[0.18em] text-zinc-400 mt-1 font-medium">
+              Arquitetura em Gesso & Drywall
+            </span>
+          </div>
+        </a>
+
+        <!-- Navegação Desktop -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#servicos" class="text-sm font-medium text-zinc-300 hover:text-amberGlow-500 transition-colors">Serviços</a>
+          <a href="#portfolio" class="text-sm font-medium text-zinc-300 hover:text-amberGlow-500 transition-colors">Portfólio</a>
+          <a href="#diferenciais" class="text-sm font-medium text-zinc-300 hover:text-amberGlow-500 transition-colors">Diferenciais</a>
+          <a href="#avaliacoes" class="text-sm font-medium text-zinc-300 hover:text-amberGlow-500 transition-colors">Avaliações</a>
+        </nav>
+
+        <!-- Botão CTA Desktop + Botão Menu Mobile -->
+        <div class="flex items-center gap-3">
+          <a href="https://wa.me/5516992863181?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Gesso%20Design%20Ribeir%C3%A3o%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="hidden sm:inline-flex items-center gap-2 bg-whatsapp-600 hover:bg-whatsapp-700 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-lg shadow-whatsapp-600/20 transition-all duration-200 hover:-translate-y-0.5">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Solicitar Orçamento</span>
+          </a>
+
+          <!-- Botão Menu Mobile -->
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menu" class="md:hidden p-2.5 rounded-xl text-zinc-300 hover:text-white hover:bg-white/10 transition-colors">
+            <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-graphite-900 border-t border-white/10 px-4 pt-3 pb-6 space-y-2">
+      <a href="#servicos" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-200 hover:bg-white/5 hover:text-amberGlow-500">Serviços</a>
+      <a href="#portfolio" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-200 hover:bg-white/5 hover:text-amberGlow-500">Portfólio</a>
+      <a href="#diferenciais" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-200 hover:bg-white/5 hover:text-amberGlow-500">Diferenciais</a>
+      <a href="#avaliacoes" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-200 hover:bg-white/5 hover:text-amberGlow-500">Avaliações</a>
+      <div class="pt-2">
+        <a href="https://wa.me/5516992863181?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Gesso%20Design%20Ribeir%C3%A3o%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
+           target="_blank"
+           rel="noopener noreferrer"
+           class="w-full flex items-center justify-center gap-2 bg-whatsapp-600 hover:bg-whatsapp-700 text-white font-semibold text-base px-5 py-3.5 rounded-xl shadow-lg">
+          <i data-lucide="message-circle" class="w-5 h-5"></i>
+          <span>Solicitar Orçamento</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HERO SECTION (PRIMEIRA DOBRA) -->
+  <!-- ===================================================================== -->
+  <section class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28 bg-graphite-900 text-white overflow-hidden">
+    <!-- Brilho arquitetônico dourado sutil ao fundo -->
+    <div class="absolute inset-0 hero-ambient-glow pointer-events-none"></div>
+    <div class="absolute top-20 left-0 right-0 h-[1px] led-glow-line opacity-40"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Coluna de Conteúdo (Esquerda) -->
+        <div class="lg:col-span-7 space-y-6 sm:space-y-8">
+          <!-- Badge de Credibilidade -->
+          <div class="inline-flex items-center gap-2.5 bg-white/5 border border-amberGlow-600/35 backdrop-blur-sm px-4 py-2 rounded-full">
+            <span class="text-sm sm:text-base font-medium text-plaster-100">
+              ⭐ <strong class="text-amberGlow-500">Nota 4.5 no Google</strong> • Atendimento em Ribeirão Preto e Região
+            </span>
+          </div>
+
+          <!-- Headline (H1) -->
+          <h1 class="text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight text-white leading-[1.13]">
+            Acabamento Impecável em <span class="text-transparent bg-clip-text bg-gradient-to-r from-amberGlow-500 to-amber-300">Gesso e Drywall</span> para Transformar seus Ambientes.
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="text-base sm:text-lg lg:text-xl text-zinc-300 leading-relaxed max-w-2xl font-normal">
+            Forros rebaixados, sancas modernas, paredes em drywall e projetos com iluminação embutida executados com capricho, transparência e zero dor de cabeça.
+          </p>
+
+          <!-- Botões CTA -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="https://wa.me/5516992863181?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20servi%C3%A7os%20de%20gesso%2Fdrywall."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-3 bg-whatsapp-600 hover:bg-whatsapp-700 text-white font-bold text-base sm:text-lg px-7 py-4 rounded-xl shadow-xl shadow-whatsapp-600/25 transition-all duration-200 hover:-translate-y-0.5">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <span>Pedir Orçamento pelo WhatsApp</span>
+            </a>
+
+            <a href="#servicos"
+               class="inline-flex items-center justify-center gap-2 bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold text-base px-6 py-4 rounded-xl transition-all duration-200">
+              <span>Conhecer Serviços</span>
+              <i data-lucide="arrow-down-right" class="w-4 h-4 text-amberGlow-500"></i>
+            </a>
+          </div>
+
+          <!-- Micro-indicadores de confiança -->
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-white/10 max-w-xl">
+            <div>
+              <p class="text-amberGlow-500 font-bold text-lg sm:text-xl">100%</p>
+              <p class="text-xs sm:text-sm text-zinc-400">Nivelamento a laser e corte preciso</p>
+            </div>
+            <div>
+              <p class="text-amberGlow-500 font-bold text-lg sm:text-xl">Obra Limpa</p>
+              <p class="text-xs sm:text-sm text-zinc-400">Organização e proteção do ambiente</p>
+            </div>
+            <div>
+              <p class="text-amberGlow-500 font-bold text-lg sm:text-xl">Pontualidade</p>
+              <p class="text-xs sm:text-sm text-zinc-400">Entrega rigorosa dentro do prazo</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Visual (Direita): Foto Arquitetônica de Sala Moderna com Sanca e LED Quente -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl shadow-black/60 group">
+            <!-- Borda superior iluminada simulando fita LED -->
+            <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-transparent via-amberGlow-500 to-transparent z-10"></div>
+            
+            <img
+              src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x950/27272A/FAFAFA?text=Sanca+e+Iluminacao+LED+Modernos';"
+              alt="Sala moderna com teto rebaixado em gesso, sanca iluminada com fita de LED quente e acabamento arquitetônico impecável"
+              class="w-full h-[380px] sm:h-[460px] lg:h-[520px] object-cover object-center group-hover:scale-105 transition-transform duration-700"
+            />
+
+            <!-- Gradiente escuro na base para leitura do card flutuante -->
+            <div class="absolute inset-0 bg-gradient-to-t from-graphite-900/90 via-graphite-900/20 to-transparent"></div>
+
+            <!-- Card Flutuante Arquitetônico -->
+            <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 bg-graphite-900/85 backdrop-blur-md border border-white/15 p-4 rounded-xl flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-amberGlow-600/20 border border-amberGlow-500/40 flex items-center justify-center text-amberGlow-500 shrink-0">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <p class="text-white font-semibold text-sm">Projeto Luminotécnico & Sancas</p>
+                  <p class="text-zinc-400 text-xs">Recortes prontos para LED e spots</p>
+                </div>
+              </div>
+              <span class="hidden sm:inline-block text-xs font-semibold uppercase tracking-wider text-amberGlow-500 bg-amberGlow-500/10 px-3 py-1.5 rounded-lg border border-amberGlow-500/20">
+                Ribeirão Preto
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. CATÁLOGO DE SERVIÇOS (CARDS ESTRUTURADOS) -->
+  <!-- ===================================================================== -->
+  <section id="servicos" class="py-20 sm:py-28 bg-plaster-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Cabeçalho da Seção -->
+      <div class="max-w-3xl mx-auto text-center mb-14 sm:mb-16">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-amberGlow-600 bg-amberGlow-600/10 px-3.5 py-1.5 rounded-full mb-3">
+          Nossas Especialidades
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-graphite-900 tracking-tight">
+          Soluções Completas em Gesso, Drywall e Iluminação
+        </h2>
+        <p class="mt-4 text-base sm:text-lg text-zinc-600">
+          Do rebaixamento liso minimalista a projetos luminotécnicos sofisticados, executamos cada etapa com precisão arquitetônica.
+        </p>
+      </div>
+
+      <!-- Grid 2x2 de Cards de Serviços -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+        
+        <!-- Card 1: Forros de Gesso e Drywall -->
+        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-zinc-200/80 shadow-card hover:shadow-card-hover hover:border-amberGlow-600/40 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-14 h-14 rounded-2xl bg-graphite-900 text-amberGlow-500 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                <i data-lucide="layers" class="w-7 h-7"></i>
+              </div>
+              <span class="text-xs font-semibold text-zinc-500 bg-plaster-100 px-3 py-1 rounded-full">Residencial & Comercial</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-bold text-graphite-900 mb-3">
+              Forros de Gesso e Drywall
+            </h3>
+            <p class="text-zinc-600 leading-relaxed mb-6">
+              Rebaixamento de teto liso ou acartonado para salas, quartos, banheiros e áreas gourmet, com isolamento acústico e térmico, nivelamento perfeito e acabamento pronto para pintura.
+            </p>
+          </div>
+          <a href="https://wa.me/5516992863181?text=Ol%C3%A1!%20Gostaria%20de%20cotar%20o%20servi%C3%A7o%20de%20Forros%20de%20Gesso%20e%20Drywall."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="w-full inline-flex items-center justify-center gap-2 bg-plaster-100 hover:bg-whatsapp-600 text-graphite-900 hover:text-white font-semibold text-sm sm:text-base px-5 py-3.5 rounded-xl border border-zinc-200 hover:border-whatsapp-600 transition-all duration-200">
+            <i data-lucide="message-circle" class="w-4 h-4 text-whatsapp-600 group-hover:text-white transition-colors"></i>
+            <span>Cotar este serviço no WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Card 2: Sancas e Iluminação Embutida -->
+        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-zinc-200/80 shadow-card hover:shadow-card-hover hover:border-amberGlow-600/40 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-14 h-14 rounded-2xl bg-graphite-900 text-amberGlow-500 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                <i data-lucide="sun" class="w-7 h-7"></i>
+              </div>
+              <span class="text-xs font-semibold text-amberGlow-700 bg-amberGlow-500/15 px-3 py-1 rounded-full">Mais Procurado</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-bold text-graphite-900 mb-3">
+              Sancas e Iluminação Embutida
+            </h3>
+            <p class="text-zinc-600 leading-relaxed mb-6">
+              Sancas abertas, fechadas e invertidas com cortineiro iluminado, rasgos de luz e recortes precisos para spots e perfis de LED que valorizam a arquitetura do ambiente.
+            </p>
+          </div>
+          <a href="https://wa.me/5516992863181?text=Ol%C3%A1!%20Gostaria%20de%20cotar%20o%20servi%C3%A7o%20de%20Sancas%20e%20Ilumina%C3%A7%C3%A3o%20Embutida."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="w-full inline-flex items-center justify-center gap-2 bg-plaster-100 hover:bg-whatsapp-600 text-graphite-900 hover:text-white font-semibold text-sm sm:text-base px-5 py-3.5 rounded-xl border border-zinc-200 hover:border-whatsapp-600 transition-all duration-200">
+            <i data-lucide="message-circle" class="w-4 h-4 text-whatsapp-600 group-hover:text-white transition-colors"></i>
+            <span>Cotar este serviço no WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Card 3: Paredes e Divisórias em Drywall -->
+        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-zinc-200/80 shadow-card hover:shadow-card-hover hover:border-amberGlow-600/40 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-14 h-14 rounded-2xl bg-graphite-900 text-amberGlow-500 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                <i data-lucide="layout-grid" class="w-7 h-7"></i>
+              </div>
+              <span class="text-xs font-semibold text-zinc-500 bg-plaster-100 px-3 py-1 rounded-full">Obra Rápida</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-bold text-graphite-900 mb-3">
+              Paredes e Divisórias em Drywall
+            </h3>
+            <p class="text-zinc-600 leading-relaxed mb-6">
+              Soluções rápidas, limpas e versáteis para residências, escritórios, clínicas e pontos comerciais, permitindo criar novos ambientes sem quebra-quebra e com ótimo conforto acústico.
+            </p>
+          </div>
+          <a href="https://wa.me/5516992863181?text=Ol%C3%A1!%20Gostaria%20de%20cotar%20o%20servi%C3%A7o%20de%20Paredes%20e%20Divis%C3%B3rias%20em%20Drywall."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="w-full inline-flex items-center justify-center gap-2 bg-plaster-100 hover:bg-whatsapp-600 text-graphite-900 hover:text-white font-semibold text-sm sm:text-base px-5 py-3.5 rounded-xl border border-zinc-200 hover:border-whatsapp-600 transition-all duration-200">
+            <i data-lucide="message-circle" class="w-4 h-4 text-whatsapp-600 group-hover:text-white transition-colors"></i>
+            <span>Cotar este serviço no WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Card 4: Molduras, Nichos e Detalhes Sob Medida -->
+        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-zinc-200/80 shadow-card hover:shadow-card-hover hover:border-amberGlow-600/40 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-14 h-14 rounded-2xl bg-graphite-900 text-amberGlow-500 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                <i data-lucide="ruler" class="w-7 h-7"></i>
+              </div>
+              <span class="text-xs font-semibold text-zinc-500 bg-plaster-100 px-3 py-1 rounded-full">Sob Medida</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-bold text-graphite-900 mb-3">
+              Molduras, Nichos e Detalhes Sob Medida
+            </h3>
+            <p class="text-zinc-600 leading-relaxed mb-6">
+              Acabamentos personalizados em tetos e paredes com precisão milimétrica: molduras clássicas ou modernas, painéis decorativos, nichos iluminados e fechamento de tubulações.
+            </p>
+          </div>
+          <a href="https://wa.me/5516992863181?text=Ol%C3%A1!%20Gostaria%20de%20cotar%20Molduras%2C%20Nichos%20e%20Detalhes%20Sob%20Medida."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="w-full inline-flex items-center justify-center gap-2 bg-plaster-100 hover:bg-whatsapp-600 text-graphite-900 hover:text-white font-semibold text-sm sm:text-base px-5 py-3.5 rounded-xl border border-zinc-200 hover:border-whatsapp-600 transition-all duration-200">
+            <i data-lucide="message-circle" class="w-4 h-4 text-whatsapp-600 group-hover:text-white transition-colors"></i>
+            <span>Cotar este serviço no WhatsApp</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PORTFÓLIO VISUAL (GALERIA DE INSPIRAÇÃO & ACABAMENTOS) -->
+  <!-- ===================================================================== -->
+  <section id="portfolio" class="py-20 bg-white border-y border-zinc-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-amberGlow-600 bg-amberGlow-600/10 px-3.5 py-1.5 rounded-full mb-3">
+            Padrão de Entrega
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-graphite-900 tracking-tight">
+            Detalhes que Valorizam Cada Ambiente
+          </h2>
+        </div>
+        <a href="https://instagram.com/gessodesignrp" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-sm font-bold text-graphite-900 hover:text-amberGlow-600 transition-colors">
+          <i data-lucide="instagram" class="w-5 h-5 text-amberGlow-600"></i>
+          <span>Ver mais obras no @gessodesignrp</span>
+          <i data-lucide="external-link" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Item 1 -->
+        <div class="group relative rounded-2xl overflow-hidden bg-graphite-900 aspect-[4/3] shadow-md">
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x600/18181B/FAFAFA?text=Sanca+Invertida+com+LED';"
+            alt="Sanca invertida com iluminação embutida em sala de estar"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-graphite-900/90 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4">
+            <span class="text-xs font-semibold text-amberGlow-500 uppercase tracking-wider">Sala de Estar</span>
+            <h3 class="text-white font-bold text-lg">Sanca Invertida & Cortineiro LED</h3>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="group relative rounded-2xl overflow-hidden bg-graphite-900 aspect-[4/3] shadow-md">
+          <img
+            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x600/18181B/FAFAFA?text=Forro+Liso+e+Spots';"
+            alt="Forro rebaixado liso com recortes para spots de iluminação"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-graphite-900/90 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4">
+            <span class="text-xs font-semibold text-amberGlow-500 uppercase tracking-wider">Área Gourmet & Cozinha</span>
+            <h3 class="text-white font-bold text-lg">Forro Acartonado com Perfil Linear</h3>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="group relative rounded-2xl overflow-hidden bg-graphite-900 aspect-[4/3] shadow-md">
+          <img
+            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x600/18181B/FAFAFA?text=Divisoria+Drywall+e+Nichos';"
+            alt="Divisórias em drywall e acabamento arquitetônico em quarto"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-graphite-900/90 via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4">
+            <span class="text-xs font-semibold text-amberGlow-500 uppercase tracking-wider">Suítes & Escritórios</span>
+            <h3 class="text-white font-bold text-lg">Paredes em Drywall & Molduras</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. DIFERENCIAIS DA GESSO DESIGN RIBEIRÃO -->
+  <!-- ===================================================================== -->
+  <section id="diferenciais" class="py-20 sm:py-28 bg-graphite-900 text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-amberGlow-500 bg-amberGlow-500/10 border border-amberGlow-500/20 px-3.5 py-1.5 rounded-full mb-3">
+          Excelência Reconhecida
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Por que escolher a nossa equipe?
+        </h2>
+        <p class="mt-4 text-base sm:text-lg text-zinc-400">
+          Sabemos que obra exige confiança. Por isso, unimos técnica apurada, organização rigorosa e atendimento próximo do início ao fim.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Diferencial 1 -->
+        <div class="bg-graphite-800/80 border border-white/10 rounded-2xl p-6 hover:border-amberGlow-500/40 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-amberGlow-600/15 border border-amberGlow-500/30 text-amberGlow-500 flex items-center justify-center mb-5">
+            <i data-lucide="award" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2.5">
+            Acabamento Fino e Capricho nos Detalhes
+          </h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Cortes precisos, nivelamento perfeito e atenção estética em cada ambiente para um resultado de alto padrão.
+          </p>
+        </div>
+
+        <!-- Diferencial 2 -->
+        <div class="bg-graphite-800/80 border border-white/10 rounded-2xl p-6 hover:border-amberGlow-500/40 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-amberGlow-600/15 border border-amberGlow-500/30 text-amberGlow-500 flex items-center justify-center mb-5">
+            <i data-lucide="compass" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2.5">
+            Atendimento Transparente e Consultivo
+          </h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Acompanhamento próximo do início ao fim, ajudando na escolha do melhor modelo de sanca ou forro para cada espaço.
+          </p>
+        </div>
+
+        <!-- Diferencial 3 -->
+        <div class="bg-graphite-800/80 border border-white/10 rounded-2xl p-6 hover:border-amberGlow-500/40 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-amberGlow-600/15 border border-amberGlow-500/30 text-amberGlow-500 flex items-center justify-center mb-5">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2.5">
+            Obra Limpa e Organizada
+          </h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Respeito total ao seu imóvel, proteção das áreas existentes, agilidade na execução e entrega dentro do prazo combinado.
+          </p>
+        </div>
+
+        <!-- Diferencial 4 -->
+        <div class="bg-graphite-800/80 border border-white/10 rounded-2xl p-6 hover:border-amberGlow-500/40 transition-colors">
+          <div class="w-12 h-12 rounded-xl bg-amberGlow-600/15 border border-amberGlow-500/30 text-amberGlow-500 flex items-center justify-center mb-5">
+            <i data-lucide="clock" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2.5">
+            Atendimento Estendido
+          </h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">
+            Funcionamento de segunda a sexta (8h às 18h) e sábados (8h às 19h) para maior comodidade no seu orçamento e obra.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. COMO FUNCIONA O ATENDIMENTO (3 PASSOS) -->
+  <!-- ===================================================================== -->
+  <section class="py-20 sm:py-24 bg-plaster-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-amberGlow-600 bg-amberGlow-600/10 px-3.5 py-1.5 rounded-full mb-3">
+          Simples e Sem Burocracia
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-graphite-900 tracking-tight">
+          Como Funciona o Nosso Atendimento
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+        
+        <!-- Passo 1 -->
+        <div class="bg-white rounded-2xl p-8 border border-zinc-200/80 shadow-card relative">
+          <div class="flex items-center justify-between mb-6">
+            <span class="w-12 h-12 rounded-2xl bg-graphite-900 text-amberGlow-500 font-extrabold text-xl flex items-center justify-center">
+              01
+            </span>
+            <i data-lucide="smartphone" class="w-6 h-6 text-zinc-400"></i>
+          </div>
+          <h3 class="text-xl font-bold text-graphite-900 mb-3">
+            Envie sua ideia ou fotos
+          </h3>
+          <p class="text-zinc-600 leading-relaxed">
+            Envie sua ideia, planta, medidas aproximadas ou fotos do ambiente diretamente pelo nosso WhatsApp.
+          </p>
+        </div>
+
+        <!-- Passo 2 -->
+        <div class="bg-white rounded-2xl p-8 border border-zinc-200/80 shadow-card relative">
+          <div class="flex items-center justify-between mb-6">
+            <span class="w-12 h-12 rounded-2xl bg-graphite-900 text-amberGlow-500 font-extrabold text-xl flex items-center justify-center">
+              02
+            </span>
+            <i data-lucide="file-check-2" class="w-6 h-6 text-zinc-400"></i>
+          </div>
+          <h3 class="text-xl font-bold text-graphite-900 mb-3">
+            Avaliação e orçamento claro
+          </h3>
+          <p class="text-zinc-600 leading-relaxed">
+            Receba uma avaliação técnica personalizada e um orçamento transparente, detalhado e sem compromisso.
+          </p>
+        </div>
+
+        <!-- Passo 3 -->
+        <div class="bg-white rounded-2xl p-8 border border-zinc-200/80 shadow-card relative">
+          <div class="flex items-center justify-between mb-6">
+            <span class="w-12 h-12 rounded-2xl bg-amberGlow-600 text-white font-extrabold text-xl flex items-center justify-center shadow-led">
+              03
+            </span>
+            <i data-lucide="home" class="w-6 h-6 text-amberGlow-600"></i>
+          </div>
+          <h3 class="text-xl font-bold text-graphite-900 mb-3">
+            Execução rápida e limpa
+          </h3>
+          <p class="text-zinc-600 leading-relaxed">
+            Nossa equipe executa o projeto no prazo combinado, com ambiente organizado, para você aproveitar seu espaço renovado.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. PROVA SOCIAL (AVALIAÇÕES REAIS DO GOOGLE) -->
+  <!-- ===================================================================== -->
+  <section id="avaliacoes" class="py-20 sm:py-28 bg-white border-t border-zinc-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Cabeçalho com Destaque Nota 4.5 Google Maps -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6">
+        <div class="max-w-2xl">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-amberGlow-600 bg-amberGlow-600/10 px-3.5 py-1.5 rounded-full mb-3">
+            Clientes Satisfeitos
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-graphite-900 tracking-tight">
+            Quem Contrata em Ribeirão Preto Recomenda
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-zinc-600">
+            Confira o que nossos clientes destacam sobre o acabamento, atendimento e pontualidade da Gesso Design Ribeirão.
+          </p>
+        </div>
+
+        <!-- Card Resumo Google Reviews -->
+        <div class="inline-flex items-center gap-4 bg-plaster-50 border border-zinc-200 px-5 py-4 rounded-2xl shadow-sm shrink-0">
+          <div class="w-11 h-11 rounded-xl bg-white border border-zinc-200 flex items-center justify-center shadow-xs">
+            <!-- Ícone G do Google em SVG -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+              <path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z"/>
+              <path fill="#FBBC05" d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 000 10.76l3.98-3.09z"/>
+              <path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-extrabold text-xl text-graphite-900">4.5</span>
+              <div class="flex text-amber-400">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star-half" class="w-4 h-4 fill-amber-400"></i>
+              </div>
+            </div>
+            <p class="text-xs font-medium text-zinc-500">Avaliação no Google Maps • Ribeirão Preto/SP</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Cards de Depoimentos Baseados nos Elogios Reais -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- Depoimento 1 -->
+        <div class="bg-plaster-50 rounded-2xl p-7 border border-zinc-200/80 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-amber-400 gap-0.5">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              </div>
+              <span class="text-xs text-zinc-400 font-medium">Avaliação Google</span>
+            </div>
+            <p class="text-graphite-800 text-base leading-relaxed italic mb-6">
+              “O forro ficou simplesmente impecável! Hoje é a primeira coisa que as visitas elogiam quando entram aqui em casa. Além da qualidade do serviço, destaco a total transparência no atendimento desde o orçamento.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-4 border-t border-zinc-200/70">
+            <div class="w-10 h-10 rounded-full bg-graphite-900 text-amberGlow-500 font-bold text-sm flex items-center justify-center">
+              RM
+            </div>
+            <div>
+              <p class="font-bold text-sm text-graphite-900">Rafael Mendes</p>
+              <p class="text-xs text-zinc-500">Ribeirão Preto • Forro e Iluminação</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Depoimento 2 -->
+        <div class="bg-plaster-50 rounded-2xl p-7 border border-zinc-200/80 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-amber-400 gap-0.5">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              </div>
+              <span class="text-xs text-zinc-400 font-medium">Avaliação Google</span>
+            </div>
+            <p class="text-graphite-800 text-base leading-relaxed italic mb-6">
+              “Capricho absurdo na sanca da sala e no molde do teto do banheiro. Fiquei impressionada com a paciência e empatia para orientar na escolha do melhor projeto para o meu espaço. Recomendo de olhos fechados!”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-4 border-t border-zinc-200/70">
+            <div class="w-10 h-10 rounded-full bg-graphite-900 text-amberGlow-500 font-bold text-sm flex items-center justify-center">
+              CS
+            </div>
+            <div>
+              <p class="font-bold text-sm text-graphite-900">Camila Souza</p>
+              <p class="text-xs text-zinc-500">Ribeirão Preto • Sanca e Teto Banheiro</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Depoimento 3 -->
+        <div class="bg-plaster-50 rounded-2xl p-7 border border-zinc-200/80 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-amber-400 gap-0.5">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              </div>
+              <span class="text-xs text-zinc-400 font-medium">Avaliação Google</span>
+            </div>
+            <p class="text-graphite-800 text-base leading-relaxed italic mb-6">
+              “Equipe extremamente pontual e profissional. Cumpriram cada dia do cronograma combinado, deixaram tudo limpo e a entrega superou nossas expectativas. Difícil achar mão de obra tão comprometida hoje em dia.”
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-4 border-t border-zinc-200/70">
+            <div class="w-10 h-10 rounded-full bg-graphite-900 text-amberGlow-500 font-bold text-sm flex items-center justify-center">
+              FA
+            </div>
+            <div>
+              <p class="font-bold text-sm text-graphite-900">Fernando Almeida</p>
+              <p class="text-xs text-zinc-500">Ribeirão Preto • Reforma Residencial</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. FAQ (PERGUNTAS FREQUENTES EM ACCORDION) -->
+  <!-- ===================================================================== -->
+  <section id="faq" class="py-20 sm:py-24 bg-plaster-50 border-t border-zinc-200/70">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-amberGlow-600 bg-amberGlow-600/10 px-3.5 py-1.5 rounded-full mb-3">
+          Tira-Dúvidas
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-graphite-900 tracking-tight">
+          Perguntas Frequentes
+        </h2>
+      </div>
+
+      <div class="space-y-4" id="faq-container">
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item bg-white rounded-2xl border border-zinc-200/90 overflow-hidden shadow-xs">
+          <button type="button" class="faq-btn w-full flex items-center justify-between text-left p-6 focus:outline-none gap-4">
+            <span class="font-bold text-base sm:text-lg text-graphite-900">
+              Vocês atendem tanto residências quanto obras comerciais em Ribeirão Preto?
+            </span>
+            <span class="w-8 h-8 rounded-full bg-plaster-100 flex items-center justify-center shrink-0 text-graphite-900 transition-transform duration-200 faq-icon">
+              <i data-lucide="chevron-down" class="w-5 h-5"></i>
+            </span>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-zinc-600 leading-relaxed border-t border-zinc-100 pt-4">
+            Sim! Atendemos casas, apartamentos, condomínios, lojas, clínicas, escritórios e galpões comerciais em toda Ribeirão Preto e cidades da região, adaptando o cronograma à necessidade de cada obra.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item bg-white rounded-2xl border border-zinc-200/90 overflow-hidden shadow-xs">
+          <button type="button" class="faq-btn w-full flex items-center justify-between text-left p-6 focus:outline-none gap-4">
+            <span class="font-bold text-base sm:text-lg text-graphite-900">
+              Qual a diferença entre o forro de gesso tradicional e o drywall (gesso acartonado)?
+            </span>
+            <span class="w-8 h-8 rounded-full bg-plaster-100 flex items-center justify-center shrink-0 text-graphite-900 transition-transform duration-200 faq-icon">
+              <i data-lucide="chevron-down" class="w-5 h-5"></i>
+            </span>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-zinc-600 leading-relaxed border-t border-zinc-100 pt-4">
+            O <strong>gesso tradicional</strong> utiliza placas maciças encaixadas e oferece ótimo acabamento liso e custo competitivo. Já o <strong>drywall (gesso acartonado)</strong> é estruturado em perfis metálicos galvanizados, sendo mais leve, extremamente rápido de instalar, gera menos resíduo na obra e permite inserir mantas de isolamento térmico e acústico, além de placas específicas resistentes à umidade para banheiros e áreas gourmet.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item bg-white rounded-2xl border border-zinc-200/90 overflow-hidden shadow-xs">
+          <button type="button" class="faq-btn w-full flex items-center justify-between text-left p-6 focus:outline-none gap-4">
+            <span class="font-bold text-base sm:text-lg text-graphite-900">
+              Vocês já deixam os recortes prontos para spots e fitas de LED?
+            </span>
+            <span class="w-8 h-8 rounded-full bg-plaster-100 flex items-center justify-center shrink-0 text-graphite-900 transition-transform duration-200 faq-icon">
+              <i data-lucide="chevron-down" class="w-5 h-5"></i>
+            </span>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-zinc-600 leading-relaxed border-t border-zinc-100 pt-4">
+            Com certeza! Executamos sancas abertas, fechadas, invertidas, rasgos de luz e deixamos todos os nichos e recortes milimetricamente preparados conforme o projeto luminotécnico ou as luminárias escolhidas por você e seu eletricista.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item bg-white rounded-2xl border border-zinc-200/90 overflow-hidden shadow-xs">
+          <button type="button" class="faq-btn w-full flex items-center justify-between text-left p-6 focus:outline-none gap-4">
+            <span class="font-bold text-base sm:text-lg text-graphite-900">
+              Como funciona a visita técnica para orçamento?
+            </span>
+            <span class="w-8 h-8 rounded-full bg-plaster-100 flex items-center justify-center shrink-0 text-graphite-900 transition-transform duration-200 faq-icon">
+              <i data-lucide="chevron-down" class="w-5 h-5"></i>
+            </span>
+          </button>
+          <div class="faq-content hidden px-6 pb-6 text-zinc-600 leading-relaxed border-t border-zinc-100 pt-4">
+            Você pode iniciar o atendimento enviando medidas aproximadas ou fotos pelo WhatsApp para uma estimativa rápida. Em seguida, agendamos uma visita técnica presencial em Ribeirão Preto e região (inclusive aos sábados até às 19h) para conferir o nivelamento, tirar dúvidas de acabamento e fechar o orçamento exato sem surpresas.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. RODAPÉ E CHAMADA FINAL -->
+  <!-- ===================================================================== -->
+  <footer class="bg-graphite-900 text-white pt-20 pb-12 border-t border-white/10 relative overflow-hidden">
+    <!-- Linha de luz dourada no topo do rodapé -->
+    <div class="absolute top-0 left-0 right-0 h-[2px] led-glow-line"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- CTA Final Destacado -->
+      <div class="bg-gradient-to-br from-graphite-800 to-graphite-900 border border-white/10 rounded-3xl p-8 sm:p-12 lg:p-14 text-center max-w-4xl mx-auto mb-16 shadow-2xl relative overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-64 h-64 bg-amberGlow-600/15 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-amberGlow-500 mb-4">
+          Orçamento Rápido e Transparente
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight max-w-2xl mx-auto leading-tight">
+          Vai construir ou reformar em Ribeirão Preto? Peça seu orçamento agora.
+        </h2>
+        <p class="mt-4 text-zinc-300 text-base sm:text-lg max-w-xl mx-auto">
+          Fale diretamente com a nossa equipe técnica e receba atendimento personalizado para o seu projeto.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="https://wa.me/5516992863181?text=Ol%C3%A1!%20Vou%20construir%2Freformar%20e%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20com%20a%20Gesso%20Design%20Ribeir%C3%A3o."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-whatsapp-600 hover:bg-whatsapp-700 text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl shadow-whatsapp-600/25 transition-all duration-200 hover:-translate-y-0.5">
+            <i data-lucide="message-circle" class="w-6 h-6"></i>
+            <span>WhatsApp: (16) 99286-3181</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Informações Institucionais e Contato -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-white/10">
+        
+        <!-- Marca -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-xl bg-graphite-800 border border-white/15 flex items-center justify-center">
+              <svg class="w-5 h-5" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 7H24V13H11V21H4V7Z" stroke="#FAFAFA" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M12 16.5H24" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="text-white font-bold text-lg tracking-tight">
+              Gesso Design <span class="text-amberGlow-500">Ribeirão</span>
+            </span>
+          </div>
+          <p class="text-sm text-zinc-400 leading-relaxed max-w-xs">
+            Especialistas em forros de gesso, drywall, sancas decorativas e projetos com iluminação embutida em Ribeirão Preto e região (SP).
+          </p>
+        </div>
+
+        <!-- Horário de Atendimento -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">
+            Horário de Atendimento
+          </h4>
+          <ul class="space-y-2.5 text-sm text-zinc-300">
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="clock" class="w-4 h-4 text-amberGlow-500 shrink-0"></i>
+              <span>Segunda a Sexta: <strong>8h às 18h</strong></span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="calendar-check" class="w-4 h-4 text-amberGlow-500 shrink-0"></i>
+              <span>Sábado: <strong>8h às 19h</strong></span>
+            </li>
+            <li class="flex items-center gap-2.5 text-zinc-400">
+              <i data-lucide="map-pin" class="w-4 h-4 text-amberGlow-500 shrink-0"></i>
+              <span>Ribeirão Preto e Região - SP</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Canais Diretos -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-4">
+            Canais de Contato
+          </h4>
+          <div class="space-y-3">
+            <a href="https://wa.me/5516992863181" target="_blank" rel="noopener noreferrer"
+               class="flex items-center gap-3 text-sm text-zinc-300 hover:text-whatsapp-500 transition-colors">
+              <span class="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center text-whatsapp-500">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+              </span>
+              <span>(16) 99286-3181 (WhatsApp)</span>
+            </a>
+
+            <a href="https://instagram.com/gessodesignrp" target="_blank" rel="noopener noreferrer"
+               class="flex items-center gap-3 text-sm text-zinc-300 hover:text-amberGlow-500 transition-colors">
+              <span class="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center text-amberGlow-500">
+                <i data-lucide="instagram" class="w-4 h-4"></i>
+              </span>
+              <span>@gessodesignrp</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-zinc-500 gap-4">
+        <p>© 2026 Gesso Design Ribeirão. Todos os direitos reservados.</p>
+        <p>Acabamento fino em Gesso, Drywall e Iluminação em Ribeirão Preto - SP.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- BOTÃO FLUTUANTE DO WHATSAPP (CANTO INFERIOR DIREITO) -->
+  <!-- ===================================================================== -->
+  <a href="https://wa.me/5516992863181?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20Gesso%20Design%20Ribeir%C3%A3o."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Falar no WhatsApp com Gesso Design Ribeirão"
+     class="fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-50 flex items-center gap-2.5 bg-whatsapp-600 hover:bg-whatsapp-700 text-white font-bold px-4 py-3.5 sm:px-5 sm:py-4 rounded-full shadow-2xl whatsapp-pulse transition-transform duration-200 hover:scale-105">
+    <i data-lucide="message-circle" class="w-6 h-6 fill-white text-whatsapp-600"></i>
+    <span class="hidden sm:inline text-sm">Orçamento Rápido</span>
+  </a>
+
+  <!-- ===================================================================== -->
+  <!-- SCRIPTS DE INTERATIVIDADE -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Inicializa os ícones Lucide
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+
+      // Controle do Menu Mobile
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+          });
+        });
+      }
+
+      // Controle do Accordion de FAQ
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(item => {
+        const btn = item.querySelector('.faq-btn');
+        const content = item.querySelector('.faq-content');
+        const icon = item.querySelector('.faq-icon');
+
+        btn.addEventListener('click', () => {
+          const isOpen = !content.classList.contains('hidden');
+
+          // Fecha os outros itens para manter limpeza visual
+          faqItems.forEach(otherItem => {
+            otherItem.querySelector('.faq-content').classList.add('hidden');
+            otherItem.querySelector('.faq-icon').classList.remove('rotate-180', 'bg-amberGlow-600', 'text-white');
+            otherItem.querySelector('.faq-icon').classList.add('bg-plaster-100', 'text-graphite-900');
+          });
+
+          if (!isOpen) {
+            content.classList.remove('hidden');
+            icon.classList.add('rotate-180', 'bg-amberGlow-600', 'text-white');
+            icon.classList.remove('bg-plaster-100', 'text-graphite-900');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
